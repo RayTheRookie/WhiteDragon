@@ -1,0 +1,2 @@
+package android.graphics;
+import java.io.*;public class BitmapFactory{public static class Options{public boolean inScaled;}public static Bitmap decodeStream(InputStream in){try{var img=javax.imageio.ImageIO.read(in);return img==null?null:new Bitmap(img);}catch(Exception e){return null;}}public static Bitmap decodeStream(InputStream in,Rect r,Options o){return decodeStream(in);} }

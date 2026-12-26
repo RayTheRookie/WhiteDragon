@@ -1,0 +1,2 @@
+package android.widget;
+public class AdapterView<T> extends android.view.View{public AdapterView(android.content.Context c){super(c);}public interface OnItemSelectedListener{void onItemSelected(AdapterView<?> p,android.view.View v,int position,long id);void onNothingSelected(AdapterView<?> p);}}

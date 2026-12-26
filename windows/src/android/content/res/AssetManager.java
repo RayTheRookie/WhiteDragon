@@ -1,0 +1,2 @@
+package android.content.res;
+public class AssetManager{public java.io.InputStream open(String n)throws java.io.IOException{String path=n.endsWith(".webp")?n.substring(0,n.length()-5)+".png":n;var in=AssetManager.class.getResourceAsStream("/assets/"+path);if(in==null)throw new java.io.FileNotFoundException(path);return in;}}

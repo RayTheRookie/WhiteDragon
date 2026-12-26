@@ -1,0 +1,2 @@
+package com.peachice.whitedragon;
+import android.content.Context;import android.graphics.Typeface;final class PetFonts{private static Typeface cute;static Typeface cute(Context c){if(cute==null)cute=Typeface.createFromAsset(c.getAssets(),"fonts/KuaiLe.ttf");return cute;}static CharSequence accent(String s,int start,int color,float size){return start<0||start>=s.length()?s:new android.widget.StyledText(s,start,color,size);}}

@@ -1,0 +1,2 @@
+package android.provider;
+public class Settings{public static boolean canDrawOverlays(android.content.Context c){return true;}public static final String ACTION_USAGE_ACCESS_SETTINGS="",ACTION_NOTIFICATION_LISTENER_SETTINGS="",ACTION_ACCESSIBILITY_SETTINGS="";}

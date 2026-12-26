@@ -1,0 +1,2 @@
+package android.content.res;
+public class Resources{private final AssetManager assets=new AssetManager();public android.util.DisplayMetrics getDisplayMetrics(){return new android.util.DisplayMetrics();}public AssetManager getAssets(){return assets;}}

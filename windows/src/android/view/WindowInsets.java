@@ -1,0 +1,2 @@
+package android.view;
+public class WindowInsets{public static class Type{public static int ime(){return 0;}public static int systemBars(){return 1;}public static int displayCutout(){return 2;}}public android.graphics.Insets getInsets(int i){return new android.graphics.Insets();}public android.graphics.Insets getInsetsIgnoringVisibility(int i){return getInsets(i);}}

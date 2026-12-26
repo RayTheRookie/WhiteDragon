@@ -1,0 +1,2 @@
+package android.content;
+public class Intent{public static final int FLAG_ACTIVITY_NEW_TASK=1,FLAG_ACTIVITY_CLEAR_TOP=2;public static final String ACTION_VIEW="view";public Class<?> target;public String action,url;public Intent(Context c,Class<?> t){target=t;}public Intent(String a){action=a;}public Intent(String a,android.net.Uri u){action=a;url=u.toString();}public Intent setAction(String a){action=a;return this;}public String getAction(){return action;}public Intent addFlags(int f){return this;}}

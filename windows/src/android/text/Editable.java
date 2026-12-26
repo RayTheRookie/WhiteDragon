@@ -1,0 +1,2 @@
+package android.text;
+public class Editable implements CharSequence{String s;public Editable(String s){this.s=s;}public int length(){return s.length();}public char charAt(int i){return s.charAt(i);}public CharSequence subSequence(int a,int b){return s.substring(a,b);}public String toString(){return s;}}

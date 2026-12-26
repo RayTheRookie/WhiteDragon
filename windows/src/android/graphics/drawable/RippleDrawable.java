@@ -1,0 +1,2 @@
+package android.graphics.drawable;
+public class RippleDrawable extends GradientDrawable{GradientDrawable b;public RippleDrawable(android.content.res.ColorStateList c,GradientDrawable b,Object m){this.b=b;}public void draw(java.awt.Graphics2D g,int w,int h){b.draw(g,w,h);}}

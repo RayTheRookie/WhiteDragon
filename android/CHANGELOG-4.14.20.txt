@@ -1,0 +1,5 @@
+4.14.20 - Refine the downhill visual path
+
+- Remove the added moving edge trees and rocks, preserving the original illustrated side scenery. Animate only the central snow surface.
+- Smoothly let the skier move toward the center of the playing area; use the same world-to-screen camera projection for rider and obstacle contact.
+- Draw continuous paired, fading ski tracks sampled from the actual travelled path, including steering curves. Preserve input, scoring, collision and rewards.

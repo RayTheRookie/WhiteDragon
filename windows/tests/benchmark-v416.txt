@@ -1,0 +1,9 @@
+Java 21 headless - same machine, first four lines 4.1.5, next four 4.1.6. Median here uses sorted[n/2]. No OS compositor or hardware pointer latency.
+百货超市 376.0 背包 160.1 游乐场 262.4 日常 251.2 手作工坊 193.4 小龙银行 142.0 设置 149.2 小龙之家 115.6 
+cold nav  n=8 median=193.45 ms p95=376.02 ms max=376.02 ms
+warm nav  n=40 median=83.02 ms p95=113.01 ms max=139.31 ms
+scroll with full shell paint  n=96 median=66.72 ms p95=113.99 ms max=142.12 ms
+百货超市 126.1 背包 55.1 游乐场 70.5 日常 40.3 手作工坊 51.3 小龙银行 37.3 设置 49.0 小龙之家 47.2 
+cold nav  n=8 median=51.32 ms p95=126.08 ms max=126.08 ms
+warm nav  n=40 median=16.00 ms p95=31.00 ms max=38.79 ms
+scroll with full shell paint  n=96 median=12.11 ms p95=16.85 ms max=52.44 ms

@@ -1,0 +1,2 @@
+package android.view.inputmethod;
+public class InputMethodManager{public static int SHOW_IMPLICIT=1;public void showSoftInput(android.view.View v,int i){v.requestFocusInWindow();}public void hideSoftInputFromWindow(Object o,int i){}}

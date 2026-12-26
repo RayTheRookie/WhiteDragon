@@ -1,0 +1,1 @@
+package android.widget;public record StyledText(String text,int start,int color,float relativeSize) implements CharSequence{public int length(){return text.length();}public char charAt(int i){return text.charAt(i);}public CharSequence subSequence(int a,int b){return text.substring(a,b);}public String toString(){return text;}}
